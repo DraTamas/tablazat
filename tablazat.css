@@ -1,0 +1,41 @@
+table{
+    border-collapse: collapse;
+    border: solid black 1px;
+}
+tbody{
+    border: solid black 1px;
+}
+caption{
+    font-weight: bold;
+    font-size: x-large;
+}
+thead{
+background-color: lightblue;
+}
+th{
+    border: solid black 1px;
+    padding: 15px;
+    font-weight: bold;
+    
+}
+td{
+    border: solid black 1px;
+    text-align: right;
+}
+.nevek{
+    text-align: left;
+    font-weight: bold;
+}
+.tabla{
+    width: 100%;
+    overflow-x: auto;
+}
+@media screen and (max-width: 900px){
+    .tabla{
+    word-break: break-word;
+    word-break: break-all;
+    white-space: normal;
+    }    
+}
+
+

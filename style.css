@@ -1,0 +1,54 @@
+main{
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 5fr 2fr;
+    grid-template-areas:"h h h"
+                        "n ar as"
+                        "f f f";
+    text-align: justify;
+}
+header{
+    grid-area: h;
+}
+h1{
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;                 
+    margin: 0;
+    padding: 0;        
+    color: white;          
+}
+nav ul li:hover {
+    background-color: brown;   
+}
+
+nav{
+    background-color: #333;
+}
+article {
+ grid-area: ar;   
+}
+aside{
+    grid-area: as;
+}
+footer{
+    min-height: 30px;
+    grid-area: f;
+}
+header, nav, article, aside, footer {
+    border: 1px solid #555;
+    padding: 10px;
+}
+@media screen and (max-width: 800px) {
+        main {
+        grid-template-columns: 1fr;
+        grid-template-areas:"h "
+                            "n"
+                            "ar"
+                            "as"
+                            "f";
+    }
+
+}
